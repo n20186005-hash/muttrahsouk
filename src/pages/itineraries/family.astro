@@ -133,9 +133,59 @@ const related = [
     </div>
   </section>
 
+  <section class="pt-12" aria-labelledby="guided-family-tour">
+    <div class="shell">
+      <div class="card max-w-3xl rounded-[2rem] p-6 sm:p-8">
+        <h2 id="guided-family-tour" class="display text-2xl font-black md:text-3xl">جولة عائلية في مسقط باللغة الإنجليزية</h2>
+        <p class="mt-3 text-[#58483e]">إذا أردت زيارة سوق مطرح ضمن جولة أوسع في مسقط، تعرض <bdi lang="en">Viator</bdi> جولة عائلية مدفوعة تستغرق نصف يوم وتشمل السوق. تُقدَّم الجولة باللغة الإنجليزية. يمكنك أيضاً دخول السوق مجاناً واتباع المسار العائلي أعلاه بالوتيرة التي تناسبك.</p>
+        <p id="guided-family-tour-disclosure" class="mt-4 text-sm text-[#58483e]">إفصاح عن العمولة: قد يحصل هذا الدليل على عمولة إذا حجزت عبر الرابط التالي.</p>
+        <a
+          class="tour-cta mt-3"
+          href="https://www.viator.com/en-GB/tours/Muscat/Family-Friendly-Muscat-Half-Day-City-Tour/d4389-41683P59?pid=P00339361&amp;mcid=42383&amp;medium=link&amp;campaign=muttrahsouk-muscat-city-tour"
+          rel="sponsored"
+          aria-describedby="guided-family-tour-disclosure"
+        ><span>تحقّق من المواعيد والأسعار على <bdi lang="en">Viator</bdi></span></a>
+      </div>
+    </div>
+  </section>
+
   <section class="section">
     <div class="shell rounded-[2rem] border border-[#B98739]/30 bg-[#fffaf0] p-6 text-sm text-[#66574e]">
       <p><b class="text-[#18110d]">ملاحظة التحقق:</b> روجعت إرشادات هذا المسار بتاريخ <bdi dir="ltr">2 نوفمبر 2026</bdi>. الحرارة والازدحام وتوفر المرافق تتغير بتغير الموسم والوقت، لذا راجعها ميدانياً وعدّل الأقسام بما يناسب عمر الأطفال وحالتهم.</p>
     </div>
   </section>
 </GuideLayout>
+
+<style>
+  .tour-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 64px;
+    padding: 0.75rem 1.25rem;
+    border-radius: 1rem;
+    background: #176b68;
+    color: #fff;
+    font-size: 1.125rem;
+    font-weight: 800;
+    line-height: 1.45;
+    text-align: center;
+    text-decoration: none;
+  }
+
+  .tour-cta:hover {
+    background: #104e4c;
+  }
+
+  .tour-cta:focus-visible {
+    outline: 3px solid #18110d;
+    outline-offset: 4px;
+  }
+
+  @media (min-width: 640px) {
+    .tour-cta {
+      width: auto;
+    }
+  }
+</style>

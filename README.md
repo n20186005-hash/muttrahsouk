@@ -12,7 +12,7 @@ npx wrangler deploy --dry-run
 
 Cloudflare project `muttrahsouk`, source `wrangler.jsonc` explicitly used by the adapter. The generated entry retains src/worker.js before the adapter/static fast path. Apex HTTP and the exact indexed www host redirect to HTTPS apex with path/query preserved. DNS/domain binding is an external prerequisite for serving www.
 
-Weather and marine data remain server-rendered, with validated provider/cache data, a 4.5-second full-operation deadline, independent fallbacks and up to 30-minute model caching. Marine variables are distinct; hourly mean-sea-level model peaks are not an official tide table or a navigation/swimming safety service. HTML is not stored by the service worker; offline static assets remain supported.
+The homepage links to Oman Meteorology for weather and marine forecasts and warnings. HTML is not stored by the service worker; offline static assets remain supported.
 
 Google Analytics is optional through the existing banner/settings. Choice writes are read back; refusal disables the current page immediately. Storage failures can leave a previous shared grant, and the interface discloses that limitation. Map and hosting performance services are separately described in privacy information.
 

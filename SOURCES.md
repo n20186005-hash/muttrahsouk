@@ -40,8 +40,8 @@
 - MDPI Sustainability, form and function in two traditional Middle Eastern souqs: https://mdpi-res.com/d_attachment/sustainability/sustainability-12-07154/article_deploy/sustainability-12-07154.pdf — architectural comparison including Mutrah Souq.
 
 ## Weather, sun and tides
-- Open-Meteo forecast: https://open-meteo.com/en/docs
-- Open-Meteo marine models and limits: https://open-meteo.com/en/docs/marine-weather-api — hourly mean sea level includes tides; limited coastal resolution, not suitable for coastal navigation.
+- Oman Meteorology forecasts and warnings: https://met.caa.gov.om/
+- Oman Meteorology marine forecasts and warnings: https://met.caa.gov.om/%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1/
 - Climate to Travel, Muscat monthly averages: https://www.climatestotravel.com/climate/oman/muscat — humid tropical-desert classification and monthly temperature averages.
 - Sunrise Sunset, Muscat: https://sunrisesunset.io/om/muscat/muscat/ — seasonal sunrise/sunset times.
 - Captain Wake, Muscat sunset: https://captainwake.io/sunset/muscat — sunset-time reference used for the golden-hour itinerary.
